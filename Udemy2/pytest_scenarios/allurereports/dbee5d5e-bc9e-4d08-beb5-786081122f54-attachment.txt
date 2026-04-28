@@ -1,0 +1,2 @@
+setup DB
+login test

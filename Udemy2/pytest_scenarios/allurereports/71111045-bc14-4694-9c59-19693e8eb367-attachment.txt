@@ -1,0 +1,4 @@
+setup DB connection
+Starting Appium Server
+login test
+Ending Appium Server

@@ -1,0 +1,13 @@
+
+I want to take my github copilot help to complete the flow of the test case for saucedemo.com. Here are the steps I want to automate:
+1.login to saucedemo.com
+2. Add first item to cart
+3. Click on cart icon
+4. Click on checkout button
+5. Fill in the form with first name, last name and postal code as - Anupam Kumar 560087
+6. Click on continue button
+7. Click on finish button
+8. Verify that the order is placed successfully by checking for the presence of a confirmation message or
+9. Click on Back to home button
+10. Verify that you are redirected to the homepage by checking for the presence of the homepage elements
+11. Logout from the application by clicking on the menu icon and selecting the logout option

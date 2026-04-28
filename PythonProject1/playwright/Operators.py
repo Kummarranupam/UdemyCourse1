@@ -1,0 +1,6 @@
+print("example for == operator : ", 5 == 5)
+print("example for != operator : ", 5 != 5)
+print("example for > operator : ", 5 > 5)
+print("example for >= operator : ", 5 >= 5)
+print("example for < operator : ", 5 < 5)
+print("example for <= operator : ", 5 <= 5)

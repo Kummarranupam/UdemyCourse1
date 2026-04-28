@@ -1,0 +1,4 @@
+Starting Appium Server
+logout test
+Ending Appium Server
+teardown DB connection

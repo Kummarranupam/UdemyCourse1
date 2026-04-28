@@ -1,0 +1,15 @@
+empid ={205,103,154,306,424,101,101,101,103}
+stdid = {103,405,406,205}
+print(empid)
+empid.add(505)
+print(empid)
+empid.discard(101)
+print(empid)
+sett2 = empid.intersection(stdid)
+print(sett2)
+# sett3 = empid.symmetric_difference(stdid)
+# print(sett3)
+print(empid)
+print(empid.difference(stdid))
+set4 = empid.union(stdid)
+print(set4)

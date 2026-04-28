@@ -1,0 +1,4 @@
+set ios
+logout test
+teardown ios
+teardown DB
